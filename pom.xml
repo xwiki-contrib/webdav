@@ -30,7 +30,7 @@
   <name>XWiki Contrib - WebDAV - Parent POM</name>
   <packaging>pom</packaging>
   <properties>
-    <jackrabbit.version>1.4</jackrabbit.version>
+    <jackrabbit.version>2.22.5</jackrabbit.version>
     <xwiki.release.jira.skip>false</xwiki.release.jira.skip>
     <xwiki.issueManagement.jira.id>WEBDAV</xwiki.issueManagement.jira.id>
   </properties>
